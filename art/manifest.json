@@ -1,0 +1,2490 @@
+{
+  "anya_braced": {
+    "path": "anya/boss/anya_braced.png",
+    "width": 840,
+    "height": 1280
+  },
+  "anya_dazed": {
+    "path": "anya/boss/anya_dazed.png",
+    "width": 935,
+    "height": 1280
+  },
+  "anya_hit_heavy": {
+    "path": "anya/boss/anya_hit_heavy.png",
+    "width": 857,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "anya_hit_light": {
+    "path": "anya/boss/anya_hit_light.png",
+    "width": 967,
+    "height": 1280
+  },
+  "anya_idle": {
+    "path": "anya/boss/anya_idle.png",
+    "width": 915,
+    "height": 1280
+  },
+  "anya_ko": {
+    "path": "anya/boss/anya_ko.png",
+    "width": 642,
+    "height": 1280
+  },
+  "anya_slap": {
+    "path": "anya/boss/anya_slap.png",
+    "width": 866,
+    "height": 1280,
+    "fade": {
+      "left": 78
+    }
+  },
+  "anya_unbothered": {
+    "path": "anya/boss/anya_unbothered.png",
+    "width": 861,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "anya_victory": {
+    "path": "anya/boss/anya_victory.png",
+    "width": 929,
+    "height": 1280
+  },
+  "anya_windup_feint": {
+    "path": "anya/boss/anya_windup_feint.png",
+    "width": 837,
+    "height": 1280
+  },
+  "anya_windup_power": {
+    "path": "anya/boss/anya_windup_power.png",
+    "width": 942,
+    "height": 1280
+  },
+  "anya_windup_snap": {
+    "path": "anya/boss/anya_windup_snap.png",
+    "width": 840,
+    "height": 1280
+  },
+  "app_icon": {
+    "path": "app/app_icon.png",
+    "width": 1024,
+    "height": 1024
+  },
+  "bg_arena_main": {
+    "path": "bg/bg_arena_main.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "bg_defeat": {
+    "path": "bg/bg_defeat.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "bg_training_gym": {
+    "path": "bg/bg_training_gym.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "bg_victory": {
+    "path": "bg/bg_victory.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "bianca_braced": {
+    "path": "bianca/boss/bianca_braced.png",
+    "width": 851,
+    "height": 1280
+  },
+  "bianca_dazed": {
+    "path": "bianca/boss/bianca_dazed.png",
+    "width": 937,
+    "height": 1280
+  },
+  "bianca_hit_heavy": {
+    "path": "bianca/boss/bianca_hit_heavy.png",
+    "width": 862,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "bianca_hit_light": {
+    "path": "bianca/boss/bianca_hit_light.png",
+    "width": 962,
+    "height": 1280
+  },
+  "bianca_idle": {
+    "path": "bianca/boss/bianca_idle.png",
+    "width": 926,
+    "height": 1280
+  },
+  "bianca_ko": {
+    "path": "bianca/boss/bianca_ko.png",
+    "width": 762,
+    "height": 1280
+  },
+  "bianca_slap": {
+    "path": "bianca/boss/bianca_slap.png",
+    "width": 956,
+    "height": 1280,
+    "fade": {
+      "left": 86
+    }
+  },
+  "bianca_unbothered": {
+    "path": "bianca/boss/bianca_unbothered.png",
+    "width": 933,
+    "height": 1280
+  },
+  "bianca_victory": {
+    "path": "bianca/boss/bianca_victory.png",
+    "width": 824,
+    "height": 1280
+  },
+  "bianca_windup_feint": {
+    "path": "bianca/boss/bianca_windup_feint.png",
+    "width": 845,
+    "height": 1280,
+    "fade": {
+      "left": 76
+    }
+  },
+  "bianca_windup_power": {
+    "path": "bianca/boss/bianca_windup_power.png",
+    "width": 861,
+    "height": 1280
+  },
+  "bianca_windup_snap": {
+    "path": "bianca/boss/bianca_windup_snap.png",
+    "width": 849,
+    "height": 1280
+  },
+  "boss_beckon": {
+    "path": "sheena/boss/boss_beckon.png",
+    "width": 830,
+    "height": 1280
+  },
+  "boss_beckon_2": {
+    "path": "sheena/boss/boss_beckon_2.png",
+    "width": 853,
+    "height": 1280
+  },
+  "boss_braced": {
+    "path": "sheena/boss/boss_braced.png",
+    "width": 810,
+    "height": 1280
+  },
+  "boss_dazed": {
+    "path": "sheena/boss/boss_dazed.png",
+    "width": 843,
+    "height": 1280
+  },
+  "boss_dazed_2": {
+    "path": "sheena/boss/boss_dazed_2.png",
+    "width": 830,
+    "height": 1280
+  },
+  "boss_hit": {
+    "path": "sheena/boss/boss_hit.png",
+    "width": 875,
+    "height": 1280,
+    "fade": {
+      "left": 79,
+      "right": 79
+    }
+  },
+  "boss_hit_2": {
+    "path": "sheena/boss/boss_hit_2.png",
+    "width": 875,
+    "height": 1280,
+    "fade": {
+      "left": 79,
+      "right": 79
+    }
+  },
+  "boss_hit_3": {
+    "path": "sheena/boss/boss_hit_3.png",
+    "width": 874,
+    "height": 1280,
+    "fade": {
+      "left": 79,
+      "right": 79
+    }
+  },
+  "boss_hit_light": {
+    "path": "sheena/boss/boss_hit_light.png",
+    "width": 959,
+    "height": 1280
+  },
+  "boss_hit_light_2": {
+    "path": "sheena/boss/boss_hit_light_2.png",
+    "width": 960,
+    "height": 1280
+  },
+  "boss_hit_light_3": {
+    "path": "sheena/boss/boss_hit_light_3.png",
+    "width": 927,
+    "height": 1280
+  },
+  "boss_idle": {
+    "path": "sheena/boss/boss_idle.png",
+    "width": 934,
+    "height": 1280
+  },
+  "boss_idle_2": {
+    "path": "sheena/boss/boss_idle_2.png",
+    "width": 933,
+    "height": 1280
+  },
+  "boss_idle_3": {
+    "path": "sheena/boss/boss_idle_3.png",
+    "width": 889,
+    "height": 1280,
+    "fade": {
+      "left": 80,
+      "right": 80
+    }
+  },
+  "boss_kiss": {
+    "path": "sheena/boss/boss_kiss.png",
+    "width": 831,
+    "height": 1280
+  },
+  "boss_ko": {
+    "path": "sheena/boss/boss_ko.png",
+    "width": 866,
+    "height": 1280,
+    "fade": {
+      "left": 78
+    }
+  },
+  "boss_ko_2": {
+    "path": "sheena/boss/boss_ko_2.png",
+    "width": 817,
+    "height": 1280
+  },
+  "boss_ko_view": {
+    "path": "sheena/boss/boss_ko_view.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "boss_laugh": {
+    "path": "sheena/boss/boss_laugh.png",
+    "width": 970,
+    "height": 1280,
+    "fade": {
+      "left": 87
+    }
+  },
+  "boss_nails": {
+    "path": "sheena/boss/boss_nails.png",
+    "width": 832,
+    "height": 1280
+  },
+  "boss_slap": {
+    "path": "sheena/boss/boss_slap.png",
+    "width": 1060,
+    "height": 1280,
+    "fade": {
+      "left": 95,
+      "right": 95
+    }
+  },
+  "boss_slap_2": {
+    "path": "sheena/boss/boss_slap_2.png",
+    "width": 1090,
+    "height": 1280,
+    "fade": {
+      "left": 98,
+      "right": 98
+    }
+  },
+  "boss_slap_3": {
+    "path": "sheena/boss/boss_slap_3.png",
+    "width": 1060,
+    "height": 1280,
+    "fade": {
+      "left": 95,
+      "right": 95
+    }
+  },
+  "boss_slap_backhand": {
+    "path": "sheena/boss/boss_slap_backhand.png",
+    "width": 814,
+    "height": 1280
+  },
+  "boss_slap_flick": {
+    "path": "sheena/boss/boss_slap_flick.png",
+    "width": 846,
+    "height": 1280
+  },
+  "boss_victory": {
+    "path": "sheena/boss/boss_victory.png",
+    "width": 849,
+    "height": 1280
+  },
+  "boss_victory_2": {
+    "path": "sheena/boss/boss_victory_2.png",
+    "width": 950,
+    "height": 1280,
+    "fade": {
+      "left": 85,
+      "right": 85
+    }
+  },
+  "boss_wave": {
+    "path": "sheena/boss/boss_wave.png",
+    "width": 988,
+    "height": 1280,
+    "fade": {
+      "right": 89
+    }
+  },
+  "boss_windup_feint": {
+    "path": "sheena/boss/boss_windup_feint.png",
+    "width": 867,
+    "height": 1280,
+    "fade": {
+      "right": 78
+    }
+  },
+  "boss_windup_feint_2": {
+    "path": "sheena/boss/boss_windup_feint_2.png",
+    "width": 870,
+    "height": 1280,
+    "fade": {
+      "right": 78
+    }
+  },
+  "boss_windup_feint_3": {
+    "path": "sheena/boss/boss_windup_feint_3.png",
+    "width": 868,
+    "height": 1280,
+    "fade": {
+      "right": 79
+    }
+  },
+  "boss_windup_power": {
+    "path": "sheena/boss/boss_windup_power.png",
+    "width": 1023,
+    "height": 1280
+  },
+  "boss_windup_power_2": {
+    "path": "sheena/boss/boss_windup_power_2.png",
+    "width": 1151,
+    "height": 1280
+  },
+  "boss_windup_power_3": {
+    "path": "sheena/boss/boss_windup_power_3.png",
+    "width": 1145,
+    "height": 1280
+  },
+  "boss_windup_snap": {
+    "path": "sheena/boss/boss_windup_snap.png",
+    "width": 998,
+    "height": 1280
+  },
+  "boss_windup_snap_2": {
+    "path": "sheena/boss/boss_windup_snap_2.png",
+    "width": 1031,
+    "height": 1280
+  },
+  "boss_windup_snap_3": {
+    "path": "sheena/boss/boss_windup_snap_3.png",
+    "width": 991,
+    "height": 1280
+  },
+  "boss_yawn": {
+    "path": "sheena/boss/boss_yawn.png",
+    "width": 826,
+    "height": 1280
+  },
+  "brenda_braced": {
+    "path": "brenda/boss/brenda_braced.png",
+    "width": 857,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "brenda_dazed": {
+    "path": "brenda/boss/brenda_dazed.png",
+    "width": 939,
+    "height": 1280
+  },
+  "brenda_hit_heavy": {
+    "path": "brenda/boss/brenda_hit_heavy.png",
+    "width": 859,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "brenda_hit_light": {
+    "path": "brenda/boss/brenda_hit_light.png",
+    "width": 963,
+    "height": 1280
+  },
+  "brenda_idle": {
+    "path": "brenda/boss/brenda_idle.png",
+    "width": 940,
+    "height": 1280
+  },
+  "brenda_ko": {
+    "path": "brenda/boss/brenda_ko.png",
+    "width": 792,
+    "height": 1280
+  },
+  "brenda_slap": {
+    "path": "brenda/boss/brenda_slap.png",
+    "width": 846,
+    "height": 1280,
+    "fade": {
+      "left": 76
+    }
+  },
+  "brenda_unbothered": {
+    "path": "brenda/boss/brenda_unbothered.png",
+    "width": 855,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "brenda_victory": {
+    "path": "brenda/boss/brenda_victory.png",
+    "width": 958,
+    "height": 1280
+  },
+  "brenda_windup_feint": {
+    "path": "brenda/boss/brenda_windup_feint.png",
+    "width": 854,
+    "height": 1280
+  },
+  "brenda_windup_power": {
+    "path": "brenda/boss/brenda_windup_power.png",
+    "width": 946,
+    "height": 1280
+  },
+  "brenda_windup_snap": {
+    "path": "brenda/boss/brenda_windup_snap.png",
+    "width": 858,
+    "height": 1280
+  },
+  "carmen_braced": {
+    "path": "carmen/boss/carmen_braced.png",
+    "width": 930,
+    "height": 1280
+  },
+  "carmen_dazed": {
+    "path": "carmen/boss/carmen_dazed.png",
+    "width": 940,
+    "height": 1280
+  },
+  "carmen_hit_heavy": {
+    "path": "carmen/boss/carmen_hit_heavy.png",
+    "width": 960,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "carmen_hit_light": {
+    "path": "carmen/boss/carmen_hit_light.png",
+    "width": 965,
+    "height": 1280
+  },
+  "carmen_idle": {
+    "path": "carmen/boss/carmen_idle.png",
+    "width": 871,
+    "height": 1280
+  },
+  "carmen_ko": {
+    "path": "carmen/boss/carmen_ko.png",
+    "width": 687,
+    "height": 1280
+  },
+  "carmen_slap": {
+    "path": "carmen/boss/carmen_slap.png",
+    "width": 867,
+    "height": 1280,
+    "fade": {
+      "left": 78
+    }
+  },
+  "carmen_unbothered": {
+    "path": "carmen/boss/carmen_unbothered.png",
+    "width": 859,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "carmen_victory": {
+    "path": "carmen/boss/carmen_victory.png",
+    "width": 849,
+    "height": 1280
+  },
+  "carmen_windup_feint": {
+    "path": "carmen/boss/carmen_windup_feint.png",
+    "width": 845,
+    "height": 1280
+  },
+  "carmen_windup_power": {
+    "path": "carmen/boss/carmen_windup_power.png",
+    "width": 892,
+    "height": 1280,
+    "fade": {
+      "right": 81
+    }
+  },
+  "carmen_windup_snap": {
+    "path": "carmen/boss/carmen_windup_snap.png",
+    "width": 854,
+    "height": 1280
+  },
+  "dora_braced": {
+    "path": "dora/boss/dora_braced.png",
+    "width": 855,
+    "height": 1280
+  },
+  "dora_dazed": {
+    "path": "dora/boss/dora_dazed.png",
+    "width": 944,
+    "height": 1280
+  },
+  "dora_hit_heavy": {
+    "path": "dora/boss/dora_hit_heavy.png",
+    "width": 865,
+    "height": 1280,
+    "fade": {
+      "left": 78,
+      "right": 78
+    }
+  },
+  "dora_hit_light": {
+    "path": "dora/boss/dora_hit_light.png",
+    "width": 972,
+    "height": 1280,
+    "fade": {
+      "left": 88,
+      "right": 88
+    }
+  },
+  "dora_idle": {
+    "path": "dora/boss/dora_idle.png",
+    "width": 869,
+    "height": 1280,
+    "fade": {
+      "left": 78
+    }
+  },
+  "dora_ko": {
+    "path": "dora/boss/dora_ko.png",
+    "width": 638,
+    "height": 1246
+  },
+  "dora_slap": {
+    "path": "dora/boss/dora_slap.png",
+    "width": 873,
+    "height": 1280,
+    "fade": {
+      "left": 79
+    }
+  },
+  "dora_unbothered": {
+    "path": "dora/boss/dora_unbothered.png",
+    "width": 868,
+    "height": 1280,
+    "fade": {
+      "left": 78
+    }
+  },
+  "dora_victory": {
+    "path": "dora/boss/dora_victory.png",
+    "width": 844,
+    "height": 1280
+  },
+  "dora_windup_feint": {
+    "path": "dora/boss/dora_windup_feint.png",
+    "width": 866,
+    "height": 1280
+  },
+  "dora_windup_power": {
+    "path": "dora/boss/dora_windup_power.png",
+    "width": 906,
+    "height": 1280
+  },
+  "dora_windup_snap": {
+    "path": "dora/boss/dora_windup_snap.png",
+    "width": 866,
+    "height": 1280,
+    "fade": {
+      "right": 78
+    }
+  },
+  "drill_pad": {
+    "path": "drills/drill_pad.png",
+    "width": 696,
+    "height": 1591,
+    "base": {
+      "centreX": 348,
+      "width": 602
+    }
+  },
+  "drill_pad_hit": {
+    "path": "drills/drill_pad_hit.png",
+    "width": 892,
+    "height": 1590,
+    "base": {
+      "centreX": 455,
+      "width": 602
+    }
+  },
+  "freya_braced": {
+    "path": "freya/boss/freya_braced.png",
+    "width": 941,
+    "height": 1280
+  },
+  "freya_dazed": {
+    "path": "freya/boss/freya_dazed.png",
+    "width": 923,
+    "height": 1280
+  },
+  "freya_hit_heavy": {
+    "path": "freya/boss/freya_hit_heavy.png",
+    "width": 963,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "freya_hit_light": {
+    "path": "freya/boss/freya_hit_light.png",
+    "width": 967,
+    "height": 1280
+  },
+  "freya_idle": {
+    "path": "freya/boss/freya_idle.png",
+    "width": 936,
+    "height": 1280
+  },
+  "freya_ko": {
+    "path": "freya/boss/freya_ko.png",
+    "width": 715,
+    "height": 1280
+  },
+  "freya_slap": {
+    "path": "freya/boss/freya_slap.png",
+    "width": 960,
+    "height": 1280,
+    "fade": {
+      "left": 87
+    }
+  },
+  "freya_unbothered": {
+    "path": "freya/boss/freya_unbothered.png",
+    "width": 955,
+    "height": 1280
+  },
+  "freya_victory": {
+    "path": "freya/boss/freya_victory.png",
+    "width": 945,
+    "height": 1280
+  },
+  "freya_windup_feint": {
+    "path": "freya/boss/freya_windup_feint.png",
+    "width": 960,
+    "height": 1280
+  },
+  "freya_windup_power": {
+    "path": "freya/boss/freya_windup_power.png",
+    "width": 951,
+    "height": 1280
+  },
+  "freya_windup_snap": {
+    "path": "freya/boss/freya_windup_snap.png",
+    "width": 944,
+    "height": 1280
+  },
+  "fx_confetti": {
+    "path": "fx/fx_confetti.png",
+    "width": 333,
+    "height": 283
+  },
+  "fx_confetti_p01": {
+    "path": "fx/particles/fx_confetti_p01.png",
+    "width": 87,
+    "height": 123
+  },
+  "fx_confetti_p02": {
+    "path": "fx/particles/fx_confetti_p02.png",
+    "width": 36,
+    "height": 36
+  },
+  "fx_confetti_p03": {
+    "path": "fx/particles/fx_confetti_p03.png",
+    "width": 87,
+    "height": 96
+  },
+  "fx_confetti_p04": {
+    "path": "fx/particles/fx_confetti_p04.png",
+    "width": 50,
+    "height": 41
+  },
+  "fx_confetti_p05": {
+    "path": "fx/particles/fx_confetti_p05.png",
+    "width": 23,
+    "height": 24
+  },
+  "fx_confetti_p06": {
+    "path": "fx/particles/fx_confetti_p06.png",
+    "width": 27,
+    "height": 28
+  },
+  "fx_confetti_p07": {
+    "path": "fx/particles/fx_confetti_p07.png",
+    "width": 27,
+    "height": 26
+  },
+  "fx_confetti_p08": {
+    "path": "fx/particles/fx_confetti_p08.png",
+    "width": 96,
+    "height": 78
+  },
+  "fx_confetti_p09": {
+    "path": "fx/particles/fx_confetti_p09.png",
+    "width": 26,
+    "height": 24
+  },
+  "fx_confetti_p10": {
+    "path": "fx/particles/fx_confetti_p10.png",
+    "width": 98,
+    "height": 71
+  },
+  "fx_confetti_p11": {
+    "path": "fx/particles/fx_confetti_p11.png",
+    "width": 23,
+    "height": 23
+  },
+  "fx_confetti_p12": {
+    "path": "fx/particles/fx_confetti_p12.png",
+    "width": 54,
+    "height": 54
+  },
+  "fx_confetti_p13": {
+    "path": "fx/particles/fx_confetti_p13.png",
+    "width": 30,
+    "height": 26
+  },
+  "fx_confetti_p14": {
+    "path": "fx/particles/fx_confetti_p14.png",
+    "width": 23,
+    "height": 23
+  },
+  "fx_confetti_p15": {
+    "path": "fx/particles/fx_confetti_p15.png",
+    "width": 62,
+    "height": 59
+  },
+  "fx_confetti_p16": {
+    "path": "fx/particles/fx_confetti_p16.png",
+    "width": 60,
+    "height": 45
+  },
+  "fx_confetti_p17": {
+    "path": "fx/particles/fx_confetti_p17.png",
+    "width": 38,
+    "height": 41
+  },
+  "fx_confetti_p18": {
+    "path": "fx/particles/fx_confetti_p18.png",
+    "width": 63,
+    "height": 63
+  },
+  "fx_confetti_p19": {
+    "path": "fx/particles/fx_confetti_p19.png",
+    "width": 27,
+    "height": 26
+  },
+  "fx_dizzy_stars": {
+    "path": "fx/fx_dizzy_stars.png",
+    "width": 364,
+    "height": 231
+  },
+  "fx_dust": {
+    "path": "fx/fx_dust.png",
+    "width": 334,
+    "height": 211
+  },
+  "fx_handprint": {
+    "path": "fx/fx_handprint.png",
+    "width": 365,
+    "height": 296
+  },
+  "fx_impact_big": {
+    "path": "fx/fx_impact_big.png",
+    "width": 378,
+    "height": 331
+  },
+  "fx_impact_small": {
+    "path": "fx/fx_impact_small.png",
+    "width": 320,
+    "height": 206
+  },
+  "fx_kiss": {
+    "path": "fx/fx_kiss.png",
+    "width": 338,
+    "height": 259
+  },
+  "fx_lightning": {
+    "path": "fx/fx_lightning.png",
+    "width": 239,
+    "height": 320
+  },
+  "fx_perfect_ring": {
+    "path": "fx/fx_perfect_ring.png",
+    "width": 330,
+    "height": 225
+  },
+  "fx_speedlines": {
+    "path": "fx/fx_speedlines.png",
+    "width": 322,
+    "height": 235
+  },
+  "fx_sweat": {
+    "path": "fx/fx_sweat.png",
+    "width": 247,
+    "height": 342
+  },
+  "fx_sweat_p01": {
+    "path": "fx/particles/fx_sweat_p01.png",
+    "width": 177,
+    "height": 167
+  },
+  "fx_sweat_p02": {
+    "path": "fx/particles/fx_sweat_p02.png",
+    "width": 143,
+    "height": 65
+  },
+  "fx_sweat_p03": {
+    "path": "fx/particles/fx_sweat_p03.png",
+    "width": 125,
+    "height": 60
+  },
+  "greta_braced": {
+    "path": "greta/boss/greta_braced.png",
+    "width": 939,
+    "height": 1280
+  },
+  "greta_dazed": {
+    "path": "greta/boss/greta_dazed.png",
+    "width": 933,
+    "height": 1280
+  },
+  "greta_hit_heavy": {
+    "path": "greta/boss/greta_hit_heavy.png",
+    "width": 970,
+    "height": 1280,
+    "fade": {
+      "left": 88,
+      "right": 88
+    }
+  },
+  "greta_hit_light": {
+    "path": "greta/boss/greta_hit_light.png",
+    "width": 967,
+    "height": 1280
+  },
+  "greta_idle": {
+    "path": "greta/boss/greta_idle.png",
+    "width": 947,
+    "height": 1280
+  },
+  "greta_ko": {
+    "path": "greta/boss/greta_ko.png",
+    "width": 673,
+    "height": 1280
+  },
+  "greta_slap": {
+    "path": "greta/boss/greta_slap.png",
+    "width": 965,
+    "height": 1280,
+    "fade": {
+      "left": 87
+    }
+  },
+  "greta_unbothered": {
+    "path": "greta/boss/greta_unbothered.png",
+    "width": 957,
+    "height": 1280
+  },
+  "greta_victory": {
+    "path": "greta/boss/greta_victory.png",
+    "width": 923,
+    "height": 1280
+  },
+  "greta_windup_feint": {
+    "path": "greta/boss/greta_windup_feint.png",
+    "width": 947,
+    "height": 1280
+  },
+  "greta_windup_power": {
+    "path": "greta/boss/greta_windup_power.png",
+    "width": 958,
+    "height": 1280
+  },
+  "greta_windup_snap": {
+    "path": "greta/boss/greta_windup_snap.png",
+    "width": 963,
+    "height": 1280
+  },
+  "helga_braced": {
+    "path": "helga/boss/helga_braced.png",
+    "width": 943,
+    "height": 1280
+  },
+  "helga_dazed": {
+    "path": "helga/boss/helga_dazed.png",
+    "width": 954,
+    "height": 1280
+  },
+  "helga_hit_heavy": {
+    "path": "helga/boss/helga_hit_heavy.png",
+    "width": 966,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "helga_hit_light": {
+    "path": "helga/boss/helga_hit_light.png",
+    "width": 963,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "helga_idle": {
+    "path": "helga/boss/helga_idle.png",
+    "width": 943,
+    "height": 1280
+  },
+  "helga_ko": {
+    "path": "helga/boss/helga_ko.png",
+    "width": 759,
+    "height": 1280
+  },
+  "helga_slap": {
+    "path": "helga/boss/helga_slap.png",
+    "width": 955,
+    "height": 1280,
+    "fade": {
+      "left": 86
+    }
+  },
+  "helga_unbothered": {
+    "path": "helga/boss/helga_unbothered.png",
+    "width": 941,
+    "height": 1280
+  },
+  "helga_victory": {
+    "path": "helga/boss/helga_victory.png",
+    "width": 950,
+    "height": 1280
+  },
+  "helga_windup_feint": {
+    "path": "helga/boss/helga_windup_feint.png",
+    "width": 958,
+    "height": 1280
+  },
+  "helga_windup_power": {
+    "path": "helga/boss/helga_windup_power.png",
+    "width": 927,
+    "height": 1280
+  },
+  "helga_windup_snap": {
+    "path": "helga/boss/helga_windup_snap.png",
+    "width": 947,
+    "height": 1280
+  },
+  "icon_calendar": {
+    "path": "icons/icon_calendar.png",
+    "width": 318,
+    "height": 308
+  },
+  "icon_coins": {
+    "path": "icons/icon_coins.png",
+    "width": 341,
+    "height": 286
+  },
+  "icon_hurricane": {
+    "path": "icons/icon_hurricane.png",
+    "width": 379,
+    "height": 385
+  },
+  "icon_lock": {
+    "path": "icons/icon_lock.png",
+    "width": 276,
+    "height": 312
+  },
+  "icon_play": {
+    "path": "icons/icon_play.png",
+    "width": 244,
+    "height": 274
+  },
+  "icon_rematch": {
+    "path": "icons/icon_rematch.png",
+    "width": 301,
+    "height": 303
+  },
+  "icon_settings": {
+    "path": "icons/icon_settings.png",
+    "width": 318,
+    "height": 293
+  },
+  "icon_sound_off": {
+    "path": "icons/icon_sound_off.png",
+    "width": 325,
+    "height": 300
+  },
+  "icon_sound_on": {
+    "path": "icons/icon_sound_on.png",
+    "width": 324,
+    "height": 246
+  },
+  "icon_stance_brace": {
+    "path": "icons/icon_stance_brace.png",
+    "width": 379,
+    "height": 384
+  },
+  "icon_stance_lean": {
+    "path": "icons/icon_stance_lean.png",
+    "width": 384,
+    "height": 384
+  },
+  "icon_stance_roll": {
+    "path": "icons/icon_stance_roll.png",
+    "width": 384,
+    "height": 384
+  },
+  "icon_star_empty": {
+    "path": "icons/icon_star_empty.png",
+    "width": 331,
+    "height": 309
+  },
+  "icon_star_full": {
+    "path": "icons/icon_star_full.png",
+    "width": 328,
+    "height": 307
+  },
+  "icon_streak": {
+    "path": "icons/icon_streak.png",
+    "width": 291,
+    "height": 321
+  },
+  "icon_trophy": {
+    "path": "icons/icon_trophy.png",
+    "width": 335,
+    "height": 308
+  },
+  "icon_up_chin": {
+    "path": "icons/icon_up_chin.png",
+    "width": 379,
+    "height": 385
+  },
+  "icon_up_focus": {
+    "path": "icons/icon_up_focus.png",
+    "width": 384,
+    "height": 385
+  },
+  "icon_up_power": {
+    "path": "icons/icon_up_power.png",
+    "width": 379,
+    "height": 384
+  },
+  "icon_up_stamina": {
+    "path": "icons/icon_up_stamina.png",
+    "width": 384,
+    "height": 385
+  },
+  "imani_braced": {
+    "path": "imani/boss/imani_braced.png",
+    "width": 855,
+    "height": 1280
+  },
+  "imani_dazed": {
+    "path": "imani/boss/imani_dazed.png",
+    "width": 981,
+    "height": 1280
+  },
+  "imani_hit_heavy": {
+    "path": "imani/boss/imani_hit_heavy.png",
+    "width": 902,
+    "height": 1280,
+    "fade": {
+      "left": 81,
+      "right": 81
+    }
+  },
+  "imani_hit_light": {
+    "path": "imani/boss/imani_hit_light.png",
+    "width": 986,
+    "height": 1280,
+    "fade": {
+      "left": 89
+    }
+  },
+  "imani_idle": {
+    "path": "imani/boss/imani_idle.png",
+    "width": 980,
+    "height": 1280
+  },
+  "imani_ko": {
+    "path": "imani/boss/imani_ko.png",
+    "width": 700,
+    "height": 1280
+  },
+  "imani_slap": {
+    "path": "imani/boss/imani_slap.png",
+    "width": 891,
+    "height": 1280,
+    "fade": {
+      "left": 80
+    }
+  },
+  "imani_unbothered": {
+    "path": "imani/boss/imani_unbothered.png",
+    "width": 896,
+    "height": 1280,
+    "fade": {
+      "left": 81,
+      "right": 81
+    }
+  },
+  "imani_victory": {
+    "path": "imani/boss/imani_victory.png",
+    "width": 901,
+    "height": 1280
+  },
+  "imani_windup_feint": {
+    "path": "imani/boss/imani_windup_feint.png",
+    "width": 867,
+    "height": 1280
+  },
+  "imani_windup_power": {
+    "path": "imani/boss/imani_windup_power.png",
+    "width": 930,
+    "height": 1280
+  },
+  "imani_windup_snap": {
+    "path": "imani/boss/imani_windup_snap.png",
+    "width": 895,
+    "height": 1280
+  },
+  "ingrid_braced": {
+    "path": "ingrid/boss/ingrid_braced.png",
+    "width": 952,
+    "height": 1280
+  },
+  "ingrid_dazed": {
+    "path": "ingrid/boss/ingrid_dazed.png",
+    "width": 933,
+    "height": 1280
+  },
+  "ingrid_hit_heavy": {
+    "path": "ingrid/boss/ingrid_hit_heavy.png",
+    "width": 853,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "ingrid_hit_light": {
+    "path": "ingrid/boss/ingrid_hit_light.png",
+    "width": 964,
+    "height": 1280
+  },
+  "ingrid_idle": {
+    "path": "ingrid/boss/ingrid_idle.png",
+    "width": 905,
+    "height": 1280
+  },
+  "ingrid_ko": {
+    "path": "ingrid/boss/ingrid_ko.png",
+    "width": 709,
+    "height": 1280
+  },
+  "ingrid_slap": {
+    "path": "ingrid/boss/ingrid_slap.png",
+    "width": 962,
+    "height": 1280,
+    "fade": {
+      "left": 86
+    }
+  },
+  "ingrid_unbothered": {
+    "path": "ingrid/boss/ingrid_unbothered.png",
+    "width": 850,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "ingrid_victory": {
+    "path": "ingrid/boss/ingrid_victory.png",
+    "width": 836,
+    "height": 1280
+  },
+  "ingrid_windup_feint": {
+    "path": "ingrid/boss/ingrid_windup_feint.png",
+    "width": 896,
+    "height": 1280
+  },
+  "ingrid_windup_power": {
+    "path": "ingrid/boss/ingrid_windup_power.png",
+    "width": 927,
+    "height": 1280
+  },
+  "ingrid_windup_snap": {
+    "path": "ingrid/boss/ingrid_windup_snap.png",
+    "width": 887,
+    "height": 1280
+  },
+  "intro_01_arena": {
+    "path": "intro/intro_01_arena.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "intro_02_windup": {
+    "path": "intro/intro_02_windup.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "intro_03_impact": {
+    "path": "intro/intro_03_impact.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "intro_04_wobble": {
+    "path": "intro/intro_04_wobble.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "intro_05_smirk": {
+    "path": "intro/intro_05_smirk.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "intro_06_kiss": {
+    "path": "intro/intro_06_kiss.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "intro_07_stunned": {
+    "path": "intro/intro_07_stunned.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "kiko_braced": {
+    "path": "kiko/boss/kiko_braced.png",
+    "width": 857,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "kiko_dazed": {
+    "path": "kiko/boss/kiko_dazed.png",
+    "width": 936,
+    "height": 1280
+  },
+  "kiko_hit_heavy": {
+    "path": "kiko/boss/kiko_hit_heavy.png",
+    "width": 856,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "kiko_hit_light": {
+    "path": "kiko/boss/kiko_hit_light.png",
+    "width": 956,
+    "height": 1280
+  },
+  "kiko_idle": {
+    "path": "kiko/boss/kiko_idle.png",
+    "width": 850,
+    "height": 1280
+  },
+  "kiko_ko": {
+    "path": "kiko/boss/kiko_ko.png",
+    "width": 717,
+    "height": 1280
+  },
+  "kiko_slap": {
+    "path": "kiko/boss/kiko_slap.png",
+    "width": 854,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "kiko_unbothered": {
+    "path": "kiko/boss/kiko_unbothered.png",
+    "width": 834,
+    "height": 1280
+  },
+  "kiko_victory": {
+    "path": "kiko/boss/kiko_victory.png",
+    "width": 847,
+    "height": 1280
+  },
+  "kiko_windup_feint": {
+    "path": "kiko/boss/kiko_windup_feint.png",
+    "width": 904,
+    "height": 1280
+  },
+  "kiko_windup_power": {
+    "path": "kiko/boss/kiko_windup_power.png",
+    "width": 943,
+    "height": 1280
+  },
+  "kiko_windup_snap": {
+    "path": "kiko/boss/kiko_windup_snap.png",
+    "width": 931,
+    "height": 1280
+  },
+  "lucia_braced": {
+    "path": "lucia/boss/lucia_braced.png",
+    "width": 935,
+    "height": 1280
+  },
+  "lucia_dazed": {
+    "path": "lucia/boss/lucia_dazed.png",
+    "width": 940,
+    "height": 1280
+  },
+  "lucia_hit_heavy": {
+    "path": "lucia/boss/lucia_hit_heavy.png",
+    "width": 969,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "lucia_hit_light": {
+    "path": "lucia/boss/lucia_hit_light.png",
+    "width": 966,
+    "height": 1280,
+    "fade": {
+      "right": 87
+    }
+  },
+  "lucia_idle": {
+    "path": "lucia/boss/lucia_idle.png",
+    "width": 956,
+    "height": 1280
+  },
+  "lucia_ko": {
+    "path": "lucia/boss/lucia_ko.png",
+    "width": 706,
+    "height": 1280
+  },
+  "lucia_slap": {
+    "path": "lucia/boss/lucia_slap.png",
+    "width": 865,
+    "height": 1280,
+    "fade": {
+      "left": 78
+    }
+  },
+  "lucia_unbothered": {
+    "path": "lucia/boss/lucia_unbothered.png",
+    "width": 861,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "lucia_victory": {
+    "path": "lucia/boss/lucia_victory.png",
+    "width": 838,
+    "height": 1280
+  },
+  "lucia_windup_feint": {
+    "path": "lucia/boss/lucia_windup_feint.png",
+    "width": 860,
+    "height": 1280
+  },
+  "lucia_windup_power": {
+    "path": "lucia/boss/lucia_windup_power.png",
+    "width": 880,
+    "height": 1280
+  },
+  "lucia_windup_snap": {
+    "path": "lucia/boss/lucia_windup_snap.png",
+    "width": 857,
+    "height": 1280
+  },
+  "machine_idle": {
+    "path": "drills/machine_idle.png",
+    "width": 905,
+    "height": 1591,
+    "base": {
+      "centreX": 370.5,
+      "width": 731
+    }
+  },
+  "machine_swing": {
+    "path": "drills/machine_swing.png",
+    "width": 1024,
+    "height": 1506,
+    "base": {
+      "centreX": 358.5,
+      "width": 683
+    }
+  },
+  "magda_braced": {
+    "path": "magda/boss/magda_braced.png",
+    "width": 857,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "magda_dazed": {
+    "path": "magda/boss/magda_dazed.png",
+    "width": 958,
+    "height": 1280
+  },
+  "magda_hit_heavy": {
+    "path": "magda/boss/magda_hit_heavy.png",
+    "width": 858,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "magda_hit_light": {
+    "path": "magda/boss/magda_hit_light.png",
+    "width": 962,
+    "height": 1280,
+    "fade": {
+      "right": 87
+    }
+  },
+  "magda_idle": {
+    "path": "magda/boss/magda_idle.png",
+    "width": 924,
+    "height": 1280
+  },
+  "magda_ko": {
+    "path": "magda/boss/magda_ko.png",
+    "width": 751,
+    "height": 1280
+  },
+  "magda_slap": {
+    "path": "magda/boss/magda_slap.png",
+    "width": 853,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "magda_unbothered": {
+    "path": "magda/boss/magda_unbothered.png",
+    "width": 857,
+    "height": 1280
+  },
+  "magda_victory": {
+    "path": "magda/boss/magda_victory.png",
+    "width": 951,
+    "height": 1280
+  },
+  "magda_windup_feint": {
+    "path": "magda/boss/magda_windup_feint.png",
+    "width": 859,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "magda_windup_power": {
+    "path": "magda/boss/magda_windup_power.png",
+    "width": 1003,
+    "height": 1280
+  },
+  "magda_windup_snap": {
+    "path": "magda/boss/magda_windup_snap.png",
+    "width": 849,
+    "height": 1280
+  },
+  "map_road_finish": {
+    "path": "map/map_road_finish.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "map_road_middle": {
+    "path": "map/map_road_middle.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "map_road_start": {
+    "path": "map/map_road_start.png",
+    "width": 1080,
+    "height": 1920
+  },
+  "mirela_braced": {
+    "path": "mirela/boss/mirela_braced.png",
+    "width": 851,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "mirela_dazed": {
+    "path": "mirela/boss/mirela_dazed.png",
+    "width": 954,
+    "height": 1280
+  },
+  "mirela_hit_heavy": {
+    "path": "mirela/boss/mirela_hit_heavy.png",
+    "width": 859,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "mirela_hit_light": {
+    "path": "mirela/boss/mirela_hit_light.png",
+    "width": 963,
+    "height": 1280
+  },
+  "mirela_idle": {
+    "path": "mirela/boss/mirela_idle.png",
+    "width": 924,
+    "height": 1280
+  },
+  "mirela_ko": {
+    "path": "mirela/boss/mirela_ko.png",
+    "width": 668,
+    "height": 1280
+  },
+  "mirela_slap": {
+    "path": "mirela/boss/mirela_slap.png",
+    "width": 857,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "mirela_unbothered": {
+    "path": "mirela/boss/mirela_unbothered.png",
+    "width": 855,
+    "height": 1280
+  },
+  "mirela_victory": {
+    "path": "mirela/boss/mirela_victory.png",
+    "width": 833,
+    "height": 1280
+  },
+  "mirela_windup_feint": {
+    "path": "mirela/boss/mirela_windup_feint.png",
+    "width": 854,
+    "height": 1280
+  },
+  "mirela_windup_power": {
+    "path": "mirela/boss/mirela_windup_power.png",
+    "width": 944,
+    "height": 1280
+  },
+  "mirela_windup_snap": {
+    "path": "mirela/boss/mirela_windup_snap.png",
+    "width": 858,
+    "height": 1280
+  },
+  "natalia_braced": {
+    "path": "natalia/boss/natalia_braced.png",
+    "width": 851,
+    "height": 1280
+  },
+  "natalia_dazed": {
+    "path": "natalia/boss/natalia_dazed.png",
+    "width": 970,
+    "height": 1280,
+    "fade": {
+      "right": 88
+    }
+  },
+  "natalia_hit_heavy": {
+    "path": "natalia/boss/natalia_hit_heavy.png",
+    "width": 902,
+    "height": 1280,
+    "fade": {
+      "left": 81,
+      "right": 81
+    }
+  },
+  "natalia_hit_light": {
+    "path": "natalia/boss/natalia_hit_light.png",
+    "width": 971,
+    "height": 1280,
+    "fade": {
+      "right": 88
+    }
+  },
+  "natalia_idle": {
+    "path": "natalia/boss/natalia_idle.png",
+    "width": 948,
+    "height": 1280
+  },
+  "natalia_ko": {
+    "path": "natalia/boss/natalia_ko.png",
+    "width": 723,
+    "height": 1280
+  },
+  "natalia_slap": {
+    "path": "natalia/boss/natalia_slap.png",
+    "width": 967,
+    "height": 1280,
+    "fade": {
+      "left": 87
+    }
+  },
+  "natalia_unbothered": {
+    "path": "natalia/boss/natalia_unbothered.png",
+    "width": 963,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "natalia_victory": {
+    "path": "natalia/boss/natalia_victory.png",
+    "width": 844,
+    "height": 1280
+  },
+  "natalia_windup_feint": {
+    "path": "natalia/boss/natalia_windup_feint.png",
+    "width": 952,
+    "height": 1280
+  },
+  "natalia_windup_power": {
+    "path": "natalia/boss/natalia_windup_power.png",
+    "width": 984,
+    "height": 1280
+  },
+  "natalia_windup_snap": {
+    "path": "natalia/boss/natalia_windup_snap.png",
+    "width": 968,
+    "height": 1280
+  },
+  "olga_braced": {
+    "path": "olga/boss/olga_braced.png",
+    "width": 966,
+    "height": 1280,
+    "fade": {
+      "left": 87
+    }
+  },
+  "olga_dazed": {
+    "path": "olga/boss/olga_dazed.png",
+    "width": 975,
+    "height": 1280,
+    "fade": {
+      "left": 88,
+      "right": 88
+    }
+  },
+  "olga_hit_heavy": {
+    "path": "olga/boss/olga_hit_heavy.png",
+    "width": 968,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "olga_hit_light": {
+    "path": "olga/boss/olga_hit_light.png",
+    "width": 966,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "olga_idle": {
+    "path": "olga/boss/olga_idle.png",
+    "width": 971,
+    "height": 1280
+  },
+  "olga_ko": {
+    "path": "olga/boss/olga_ko.png",
+    "width": 803,
+    "height": 1280
+  },
+  "olga_slap": {
+    "path": "olga/boss/olga_slap.png",
+    "width": 964,
+    "height": 1280,
+    "fade": {
+      "left": 86
+    }
+  },
+  "olga_unbothered": {
+    "path": "olga/boss/olga_unbothered.png",
+    "width": 964,
+    "height": 1280
+  },
+  "olga_victory": {
+    "path": "olga/boss/olga_victory.png",
+    "width": 850,
+    "height": 1280
+  },
+  "olga_windup_feint": {
+    "path": "olga/boss/olga_windup_feint.png",
+    "width": 955,
+    "height": 1280
+  },
+  "olga_windup_power": {
+    "path": "olga/boss/olga_windup_power.png",
+    "width": 967,
+    "height": 1280
+  },
+  "olga_windup_snap": {
+    "path": "olga/boss/olga_windup_snap.png",
+    "width": 938,
+    "height": 1280
+  },
+  "petra_braced": {
+    "path": "petra/boss/petra_braced.png",
+    "width": 908,
+    "height": 1280
+  },
+  "petra_dazed": {
+    "path": "petra/boss/petra_dazed.png",
+    "width": 947,
+    "height": 1280
+  },
+  "petra_hit_heavy": {
+    "path": "petra/boss/petra_hit_heavy.png",
+    "width": 967,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "petra_hit_light": {
+    "path": "petra/boss/petra_hit_light.png",
+    "width": 964,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "petra_idle": {
+    "path": "petra/boss/petra_idle.png",
+    "width": 940,
+    "height": 1280
+  },
+  "petra_ko": {
+    "path": "petra/boss/petra_ko.png",
+    "width": 688,
+    "height": 1280
+  },
+  "petra_slap": {
+    "path": "petra/boss/petra_slap.png",
+    "width": 964,
+    "height": 1280,
+    "fade": {
+      "left": 87
+    }
+  },
+  "petra_unbothered": {
+    "path": "petra/boss/petra_unbothered.png",
+    "width": 954,
+    "height": 1280
+  },
+  "petra_victory": {
+    "path": "petra/boss/petra_victory.png",
+    "width": 930,
+    "height": 1280
+  },
+  "petra_windup_feint": {
+    "path": "petra/boss/petra_windup_feint.png",
+    "width": 925,
+    "height": 1280
+  },
+  "petra_windup_power": {
+    "path": "petra/boss/petra_windup_power.png",
+    "width": 928,
+    "height": 1280
+  },
+  "petra_windup_snap": {
+    "path": "petra/boss/petra_windup_snap.png",
+    "width": 962,
+    "height": 1280
+  },
+  "player_hand_idle": {
+    "path": "hand/player_hand_idle.png",
+    "width": 311,
+    "height": 514
+  },
+  "player_hand_slap": {
+    "path": "hand/player_hand_slap.png",
+    "width": 921,
+    "height": 1385
+  },
+  "rival_anya_portrait": {
+    "path": "rivals/rival_anya_portrait.png",
+    "width": 1024,
+    "height": 952
+  },
+  "rival_bianca_portrait": {
+    "path": "rivals/rival_bianca_portrait.png",
+    "width": 1024,
+    "height": 952
+  },
+  "rival_brenda_portrait": {
+    "path": "rivals/rival_brenda_portrait.png",
+    "width": 1024,
+    "height": 947
+  },
+  "rival_carmen_portrait": {
+    "path": "rivals/rival_carmen_portrait.png",
+    "width": 998,
+    "height": 942
+  },
+  "rival_dora_portrait": {
+    "path": "rivals/rival_dora_portrait.png",
+    "width": 980,
+    "height": 932
+  },
+  "rival_freya_portrait": {
+    "path": "rivals/rival_freya_portrait.png",
+    "width": 1024,
+    "height": 952
+  },
+  "rival_greta_portrait": {
+    "path": "rivals/rival_greta_portrait.png",
+    "width": 1024,
+    "height": 952
+  },
+  "rival_helga_portrait": {
+    "path": "rivals/rival_helga_portrait.png",
+    "width": 1024,
+    "height": 952
+  },
+  "rival_imani_portrait": {
+    "path": "rivals/rival_imani_portrait.png",
+    "width": 1024,
+    "height": 887
+  },
+  "rival_ingrid_portrait": {
+    "path": "rivals/rival_ingrid_portrait.png",
+    "width": 956,
+    "height": 949
+  },
+  "rival_kiko_portrait": {
+    "path": "rivals/rival_kiko_portrait.png",
+    "width": 845,
+    "height": 944
+  },
+  "rival_lucia_portrait": {
+    "path": "rivals/rival_lucia_portrait.png",
+    "width": 1024,
+    "height": 952
+  },
+  "rival_magda_portrait": {
+    "path": "rivals/rival_magda_portrait.png",
+    "width": 965,
+    "height": 945
+  },
+  "rival_mirela_portrait": {
+    "path": "rivals/rival_mirela_portrait.png",
+    "width": 1024,
+    "height": 952
+  },
+  "rival_natalia_portrait": {
+    "path": "rivals/rival_natalia_portrait.png",
+    "width": 899,
+    "height": 944
+  },
+  "rival_olga_portrait": {
+    "path": "rivals/rival_olga_portrait.png",
+    "width": 1024,
+    "height": 947
+  },
+  "rival_petra_portrait": {
+    "path": "rivals/rival_petra_portrait.png",
+    "width": 1024,
+    "height": 927
+  },
+  "rival_rosa_portrait": {
+    "path": "rivals/rival_rosa_portrait.png",
+    "width": 1024,
+    "height": 947
+  },
+  "rival_tanya_portrait": {
+    "path": "rivals/rival_tanya_portrait.png",
+    "width": 958,
+    "height": 946
+  },
+  "rival_valeria_portrait": {
+    "path": "rivals/rival_valeria_portrait.png",
+    "width": 912,
+    "height": 946
+  },
+  "rival_yuki_portrait": {
+    "path": "rivals/rival_yuki_portrait.png",
+    "width": 981,
+    "height": 905
+  },
+  "rival_zsofia_portrait": {
+    "path": "rivals/rival_zsofia_portrait.png",
+    "width": 948,
+    "height": 952
+  },
+  "rosa_braced": {
+    "path": "rosa/boss/rosa_braced.png",
+    "width": 863,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "rosa_dazed": {
+    "path": "rosa/boss/rosa_dazed.png",
+    "width": 932,
+    "height": 1280
+  },
+  "rosa_hit_heavy": {
+    "path": "rosa/boss/rosa_hit_heavy.png",
+    "width": 965,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "rosa_hit_light": {
+    "path": "rosa/boss/rosa_hit_light.png",
+    "width": 865,
+    "height": 1280
+  },
+  "rosa_idle": {
+    "path": "rosa/boss/rosa_idle.png",
+    "width": 896,
+    "height": 1280
+  },
+  "rosa_ko": {
+    "path": "rosa/boss/rosa_ko.png",
+    "width": 718,
+    "height": 1280
+  },
+  "rosa_slap": {
+    "path": "rosa/boss/rosa_slap.png",
+    "width": 869,
+    "height": 1280,
+    "fade": {
+      "left": 78,
+      "right": 78
+    }
+  },
+  "rosa_unbothered": {
+    "path": "rosa/boss/rosa_unbothered.png",
+    "width": 843,
+    "height": 1280
+  },
+  "rosa_victory": {
+    "path": "rosa/boss/rosa_victory.png",
+    "width": 850,
+    "height": 1280
+  },
+  "rosa_windup_feint": {
+    "path": "rosa/boss/rosa_windup_feint.png",
+    "width": 858,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "rosa_windup_power": {
+    "path": "rosa/boss/rosa_windup_power.png",
+    "width": 899,
+    "height": 1280,
+    "fade": {
+      "right": 81
+    }
+  },
+  "rosa_windup_snap": {
+    "path": "rosa/boss/rosa_windup_snap.png",
+    "width": 853,
+    "height": 1280
+  },
+  "sheena_arm_far_fore": {
+    "path": "sheena/rig/sheena_arm_far_fore.png",
+    "width": 200,
+    "height": 286
+  },
+  "sheena_arm_far_upper": {
+    "path": "sheena/rig/sheena_arm_far_upper.png",
+    "width": 346,
+    "height": 744
+  },
+  "sheena_arm_far_upper_flag": {
+    "path": "sheena/rig/sheena_arm_far_upper_flag.png",
+    "width": 278,
+    "height": 688
+  },
+  "sheena_arm_near_fore": {
+    "path": "sheena/rig/sheena_arm_near_fore.png",
+    "width": 168,
+    "height": 306
+  },
+  "sheena_arm_near_upper": {
+    "path": "sheena/rig/sheena_arm_near_upper.png",
+    "width": 188,
+    "height": 414
+  },
+  "sheena_arm_near_upper_flag": {
+    "path": "sheena/rig/sheena_arm_near_upper_flag.png",
+    "width": 292,
+    "height": 686
+  },
+  "sheena_blink": {
+    "path": "sheena/rig/sheena_blink.png",
+    "width": 906,
+    "height": 220
+  },
+  "sheena_hand_far_relaxed": {
+    "path": "sheena/rig/sheena_hand_far_relaxed.png",
+    "width": 182,
+    "height": 300
+  },
+  "sheena_hand_near_relaxed": {
+    "path": "sheena/rig/sheena_hand_near_relaxed.png",
+    "width": 158,
+    "height": 290
+  },
+  "sheena_hand_near_slap": {
+    "path": "sheena/rig/sheena_hand_near_slap.png",
+    "width": 459,
+    "height": 1075
+  },
+  "sheena_head_dazed": {
+    "path": "sheena/rig/sheena_head_dazed.png",
+    "width": 978,
+    "height": 1170
+  },
+  "sheena_head_focus": {
+    "path": "sheena/rig/sheena_head_focus.png",
+    "width": 942,
+    "height": 1154
+  },
+  "sheena_head_impact": {
+    "path": "sheena/rig/sheena_head_impact.png",
+    "width": 1119,
+    "height": 1202
+  },
+  "sheena_head_kiss": {
+    "path": "sheena/rig/sheena_head_kiss.png",
+    "width": 989,
+    "height": 1175
+  },
+  "sheena_head_ko": {
+    "path": "sheena/rig/sheena_head_ko.png",
+    "width": 978,
+    "height": 1171
+  },
+  "sheena_head_smirk": {
+    "path": "sheena/rig/sheena_head_smirk.png",
+    "width": 942,
+    "height": 1154
+  },
+  "sheena_head_trash": {
+    "path": "sheena/rig/sheena_head_trash.png",
+    "width": 942,
+    "height": 1154
+  },
+  "sheena_head_victory": {
+    "path": "sheena/rig/sheena_head_victory.png",
+    "width": 1033,
+    "height": 1194
+  },
+  "sheena_head_wince": {
+    "path": "sheena/rig/sheena_head_wince.png",
+    "width": 941,
+    "height": 1154
+  },
+  "sheena_neck": {
+    "path": "sheena/rig/sheena_neck.png",
+    "width": 216,
+    "height": 206
+  },
+  "sheena_portrait": {
+    "path": "sheena/sheena_portrait.png",
+    "width": 1254,
+    "height": 1254
+  },
+  "sheena_torso": {
+    "path": "sheena/rig/sheena_torso.png",
+    "width": 774,
+    "height": 974
+  },
+  "sheena_torso_flag": {
+    "path": "sheena/rig/sheena_torso_flag.png",
+    "width": 694,
+    "height": 898
+  },
+  "tanya_braced": {
+    "path": "tanya/boss/tanya_braced.png",
+    "width": 837,
+    "height": 1280
+  },
+  "tanya_dazed": {
+    "path": "tanya/boss/tanya_dazed.png",
+    "width": 937,
+    "height": 1280
+  },
+  "tanya_hit_heavy": {
+    "path": "tanya/boss/tanya_hit_heavy.png",
+    "width": 861,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "tanya_hit_light": {
+    "path": "tanya/boss/tanya_hit_light.png",
+    "width": 972,
+    "height": 1280,
+    "fade": {
+      "left": 88
+    }
+  },
+  "tanya_idle": {
+    "path": "tanya/boss/tanya_idle.png",
+    "width": 928,
+    "height": 1280
+  },
+  "tanya_ko": {
+    "path": "tanya/boss/tanya_ko.png",
+    "width": 603,
+    "height": 1245
+  },
+  "tanya_slap": {
+    "path": "tanya/boss/tanya_slap.png",
+    "width": 857,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "tanya_unbothered": {
+    "path": "tanya/boss/tanya_unbothered.png",
+    "width": 853,
+    "height": 1280
+  },
+  "tanya_victory": {
+    "path": "tanya/boss/tanya_victory.png",
+    "width": 844,
+    "height": 1280
+  },
+  "tanya_windup_feint": {
+    "path": "tanya/boss/tanya_windup_feint.png",
+    "width": 850,
+    "height": 1280
+  },
+  "tanya_windup_power": {
+    "path": "tanya/boss/tanya_windup_power.png",
+    "width": 848,
+    "height": 1280
+  },
+  "tanya_windup_snap": {
+    "path": "tanya/boss/tanya_windup_snap.png",
+    "width": 839,
+    "height": 1280
+  },
+  "ui_btn_gold": {
+    "path": "ui/ui_btn_gold.png",
+    "width": 1004,
+    "height": 192
+  },
+  "ui_btn_grey": {
+    "path": "ui/ui_btn_grey.png",
+    "width": 1000,
+    "height": 190
+  },
+  "ui_btn_red": {
+    "path": "ui/ui_btn_red.png",
+    "width": 996,
+    "height": 190
+  },
+  "ui_btn_round": {
+    "path": "ui/ui_btn_round.png",
+    "width": 260,
+    "height": 260
+  },
+  "ui_logo": {
+    "path": "ui/ui_logo.png",
+    "width": 1751,
+    "height": 860
+  },
+  "ui_meter_frame": {
+    "path": "ui/ui_meter_frame.png",
+    "width": 2084,
+    "height": 246
+  },
+  "ui_panel": {
+    "path": "ui/ui_panel.png",
+    "width": 1034,
+    "height": 364
+  },
+  "ui_podium": {
+    "path": "ui/ui_podium.png",
+    "width": 1090,
+    "height": 1334
+  },
+  "ui_tag": {
+    "path": "ui/ui_tag.png",
+    "width": 620,
+    "height": 156
+  },
+  "valeria_braced": {
+    "path": "valeria/boss/valeria_braced.png",
+    "width": 885,
+    "height": 1280
+  },
+  "valeria_dazed": {
+    "path": "valeria/boss/valeria_dazed.png",
+    "width": 923,
+    "height": 1280
+  },
+  "valeria_hit_heavy": {
+    "path": "valeria/boss/valeria_hit_heavy.png",
+    "width": 965,
+    "height": 1280,
+    "fade": {
+      "left": 87,
+      "right": 87
+    }
+  },
+  "valeria_hit_light": {
+    "path": "valeria/boss/valeria_hit_light.png",
+    "width": 967,
+    "height": 1280
+  },
+  "valeria_idle": {
+    "path": "valeria/boss/valeria_idle.png",
+    "width": 906,
+    "height": 1280
+  },
+  "valeria_ko": {
+    "path": "valeria/boss/valeria_ko.png",
+    "width": 672,
+    "height": 1280
+  },
+  "valeria_slap": {
+    "path": "valeria/boss/valeria_slap.png",
+    "width": 965,
+    "height": 1280,
+    "fade": {
+      "left": 87
+    }
+  },
+  "valeria_unbothered": {
+    "path": "valeria/boss/valeria_unbothered.png",
+    "width": 923,
+    "height": 1280
+  },
+  "valeria_victory": {
+    "path": "valeria/boss/valeria_victory.png",
+    "width": 922,
+    "height": 1280
+  },
+  "valeria_windup_feint": {
+    "path": "valeria/boss/valeria_windup_feint.png",
+    "width": 918,
+    "height": 1280
+  },
+  "valeria_windup_power": {
+    "path": "valeria/boss/valeria_windup_power.png",
+    "width": 917,
+    "height": 1280
+  },
+  "valeria_windup_snap": {
+    "path": "valeria/boss/valeria_windup_snap.png",
+    "width": 921,
+    "height": 1280
+  },
+  "yuki_braced": {
+    "path": "yuki/boss/yuki_braced.png",
+    "width": 850,
+    "height": 1280
+  },
+  "yuki_dazed": {
+    "path": "yuki/boss/yuki_dazed.png",
+    "width": 960,
+    "height": 1280
+  },
+  "yuki_hit_heavy": {
+    "path": "yuki/boss/yuki_hit_heavy.png",
+    "width": 974,
+    "height": 1280,
+    "fade": {
+      "left": 88,
+      "right": 88
+    }
+  },
+  "yuki_hit_light": {
+    "path": "yuki/boss/yuki_hit_light.png",
+    "width": 962,
+    "height": 1280
+  },
+  "yuki_idle": {
+    "path": "yuki/boss/yuki_idle.png",
+    "width": 882,
+    "height": 1280
+  },
+  "yuki_ko": {
+    "path": "yuki/boss/yuki_ko.png",
+    "width": 687,
+    "height": 1280
+  },
+  "yuki_slap": {
+    "path": "yuki/boss/yuki_slap.png",
+    "width": 974,
+    "height": 1280,
+    "fade": {
+      "left": 88
+    }
+  },
+  "yuki_unbothered": {
+    "path": "yuki/boss/yuki_unbothered.png",
+    "width": 932,
+    "height": 1280
+  },
+  "yuki_victory": {
+    "path": "yuki/boss/yuki_victory.png",
+    "width": 920,
+    "height": 1280
+  },
+  "yuki_windup_feint": {
+    "path": "yuki/boss/yuki_windup_feint.png",
+    "width": 940,
+    "height": 1280
+  },
+  "yuki_windup_power": {
+    "path": "yuki/boss/yuki_windup_power.png",
+    "width": 952,
+    "height": 1280
+  },
+  "yuki_windup_snap": {
+    "path": "yuki/boss/yuki_windup_snap.png",
+    "width": 933,
+    "height": 1280
+  },
+  "zsofia_braced": {
+    "path": "zsofia/boss/zsofia_braced.png",
+    "width": 883,
+    "height": 1280
+  },
+  "zsofia_dazed": {
+    "path": "zsofia/boss/zsofia_dazed.png",
+    "width": 925,
+    "height": 1280
+  },
+  "zsofia_hit_heavy": {
+    "path": "zsofia/boss/zsofia_hit_heavy.png",
+    "width": 856,
+    "height": 1280,
+    "fade": {
+      "left": 77,
+      "right": 77
+    }
+  },
+  "zsofia_hit_light": {
+    "path": "zsofia/boss/zsofia_hit_light.png",
+    "width": 952,
+    "height": 1280
+  },
+  "zsofia_idle": {
+    "path": "zsofia/boss/zsofia_idle.png",
+    "width": 885,
+    "height": 1280
+  },
+  "zsofia_ko": {
+    "path": "zsofia/boss/zsofia_ko.png",
+    "width": 644,
+    "height": 1280
+  },
+  "zsofia_slap": {
+    "path": "zsofia/boss/zsofia_slap.png",
+    "width": 851,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "zsofia_unbothered": {
+    "path": "zsofia/boss/zsofia_unbothered.png",
+    "width": 858,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "zsofia_victory": {
+    "path": "zsofia/boss/zsofia_victory.png",
+    "width": 817,
+    "height": 1280
+  },
+  "zsofia_windup_feint": {
+    "path": "zsofia/boss/zsofia_windup_feint.png",
+    "width": 849,
+    "height": 1280,
+    "fade": {
+      "left": 77
+    }
+  },
+  "zsofia_windup_power": {
+    "path": "zsofia/boss/zsofia_windup_power.png",
+    "width": 908,
+    "height": 1280
+  },
+  "zsofia_windup_snap": {
+    "path": "zsofia/boss/zsofia_windup_snap.png",
+    "width": 818,
+    "height": 1280
+  }
+}
